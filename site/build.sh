@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 # Builds the website of this app with the template of BloodTheme: site/build.sh [folder]
 set -eu
-BLOODTHEME=6623204ed5a528a70fead9773c009ba4b25575d9
+BLOODTHEME=c2153f29e6632aa47d6455cf0e7c9317af4d0d34
 cd "$(dirname "$0")/.."
 template=$(mktemp -d)
 git init -q "$template"

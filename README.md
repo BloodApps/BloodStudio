@@ -4,6 +4,15 @@ A desktop app that guides you through planning and building your own app with AI
 
 **Status: idea.** There is no code and no release yet, and nothing is decided. The idea is described in [the idea issue](https://github.com/BloodApps/BloodStudio/issues/1) and will be refined before anything is built.
 
+## Website
+
+The page about the idea is built for [bloodstudio.bloodapps.org](https://bloodstudio.bloodapps.org/), in English and German. Its texts are in [`site/app.json`](site/app.json); the design comes from the [website template of BloodTheme](https://github.com/BloodApps/BloodTheme/tree/main/web), at the commit that [`site/build.sh`](site/build.sh) names. To look at it on your computer, with Git and Node.js:
+
+```sh
+sh site/build.sh _site
+python3 -m http.server -d _site
+```
+
 ## Systems
 
 Not decided yet.

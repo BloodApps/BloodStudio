@@ -5,3 +5,7 @@ All notable changes to BloodStudio are listed here. The format follows [Keep a C
 ## [Unreleased]
 
 There is no release yet.
+
+### Added
+
+- A website about the idea, in English and German.

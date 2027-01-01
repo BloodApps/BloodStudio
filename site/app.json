@@ -1,0 +1,39 @@
+{
+  "name": "BloodStudio",
+  "status": "idea",
+  "source": "https://github.com/BloodApps/BloodStudio/issues/1",
+  "en": {
+    "title": "Build your own app with AI",
+    "description": "BloodStudio is meant to guide you through planning and building, with or without coding experience.",
+    "features": [
+      { "title": "Plan first, then build", "text": "A wizard asks and describes the app in as much detail as possible." },
+      { "title": "Two ways to design", "text": "Drag and drop, or describe it in words." },
+      { "title": "See it at once", "text": "Every change shows in a live preview." },
+      { "title": "With Git", "text": "Your code lives on GitHub, GitLab or another service. Git comes with it." }
+    ],
+    "requirements": ["Systems not decided yet"],
+    "join": "Tell us what you would build.",
+    "questions": [
+      "Which AI does the work: a service with your account, or a local model?",
+      "Which kinds of apps can be built, and in which languages?",
+      "What should it do better than other AI app builders?"
+    ]
+  },
+  "de": {
+    "title": "Baue deine eigene App mit KI",
+    "description": "BloodStudio soll dich durch Planen und Bauen führen, mit oder ohne Erfahrung im Programmieren.",
+    "features": [
+      { "title": "Erst planen, dann bauen", "text": "Ein Assistent fragt nach und beschreibt die App so genau wie möglich." },
+      { "title": "Zwei Wege zum Aussehen", "text": "Elemente ziehen und ablegen oder in Worten beschreiben." },
+      { "title": "Sofort sehen", "text": "Jede Änderung zeigt sich in einer Live-Vorschau." },
+      { "title": "Mit Git", "text": "Dein Code liegt bei GitHub, GitLab oder einem anderen Dienst. Git kommt mit." }
+    ],
+    "requirements": ["Systeme noch offen"],
+    "join": "Sag uns, was du bauen würdest.",
+    "questions": [
+      "Welche KI arbeitet: ein Dienst mit deinem Konto oder ein lokales Modell?",
+      "Welche Art Apps kann man bauen, und in welchen Sprachen?",
+      "Was soll es besser machen als andere KI-Baukästen?"
+    ]
+  }
+}

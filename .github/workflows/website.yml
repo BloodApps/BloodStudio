@@ -1,0 +1,22 @@
+# Builds the website from site/ the way Cloudflare does, so that a broken page is seen before it is merged.
+name: Website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: website
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: sh site/build.sh _site
+      - run: test -f _site/index.html && test -f _site/de/index.html && test -f _site/404.html
